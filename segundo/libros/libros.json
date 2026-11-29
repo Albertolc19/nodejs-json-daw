@@ -1,0 +1,38 @@
+[
+{
+    "titulo": "Jansel y Gretel",
+    "autor": "Alberto Lopez Campo",
+    "anyo": 2026,
+    "generos": ["Cuento", "Fantasia"],
+    "disponible": true,
+    "editorial": {
+        "nombre": "MyAlbertoSA",
+        "ciudad": "Madrid",
+        "pais": "España"
+    }
+},
+{
+    "titulo": "Don Quijote",
+    "autor": "Miguel de Cervantes",
+    "anyo": 1605,
+    "generos": ["Novela", "Clásico"],
+    "disponible": true,
+    "editorial": {
+        "nombre": "Editorial Cervantes",
+        "ciudad": "Madrid",
+        "pais": "España"
+    }
+},
+{
+    "titulo": "Blancanieves",
+    "autor": "Hermanos Grimm",
+    "anyo": 1812,
+    "generos": ["Cuento", "Fantasia"],
+    "disponible": true,
+    "editorial": {
+        "nombre": "Grimm Editorial",
+        "ciudad": "Berlín",
+        "pais": " Alemania"
+    }
+}
+]

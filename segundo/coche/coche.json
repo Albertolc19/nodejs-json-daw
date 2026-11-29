@@ -1,0 +1,12 @@
+{
+    "marca": "Seat",
+    "modelo": "Ibiza",
+    "anio": 2004,
+    "kilometraje": 207.123,
+    "electrico": true,
+    "mantenimiento":{
+        "ultimaRevision": "2026-05-24",
+        "proximaRevision": "2026-09-30",
+        "taller": "Talleres Pablo"
+    }
+}

@@ -1,0 +1,38 @@
+[
+{
+    "nombre": "gta 6",
+    "desarrollador": "Alberto Lopez Campo",
+    "anyo": 2026,
+    "plataformas": ["PC","PS5"],
+    "online": true,
+    "distribuidora":{
+        "nombre": "MyAlbertoSA",
+        "pais": "Japón",
+        "fundacion": 2009
+    }
+},
+{
+    "nombre": "Marvel rivals",
+    "desarrollador": "Gundin",
+    "anyo": 2004,
+    "plataformas": ["PC", "PS4", "Xbox One", "Switch", "Mobile"],
+    "online": true,
+    "distribuidora":{
+        "nombre": "Bandai Namco Entertainment",
+        "pais": "noruega",
+        "fundacion": 1991
+    }
+},
+{
+    "nombre": "Fifa 2014",
+    "desarrollador": "Iker",
+    "anyo": 2014,
+    "plataformas": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X", "Switch", "Mobile"],
+    "online": true,
+    "distribuidora":{
+        "nombre": "Epic Games",
+        "pais": "Estados Unidos",
+        "fundacion": 1955
+    }
+}
+]

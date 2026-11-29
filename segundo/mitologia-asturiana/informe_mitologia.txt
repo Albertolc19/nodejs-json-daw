@@ -1,0 +1,170 @@
+El informe debe contener, como mínimo, la siguiente información: 
+
+
+========== EJERCICIO 1: TÍTULO ==========
+Seres de la mitología asturiana
+
+========== EJERCICIO 2: REGIÓN ==========
+Asturies
+
+========== EJERCICIO 3: CANTIDAD DE SERES ==========
+7
+
+========== EJERCICIO 4: NOMBRES DE TODOS LOS SERES ==========
+Xana
+Nuberu
+Busgosu
+Cuélebre
+Trasgu
+Guaxa
+Mouro
+
+========== EJERCICIO 5 y 6: DESCRIPCIÓN Y LUGARES y cantidad de lugares asociados ==========
+
+Ser: Xana
+Descripción: Ser femenino asociado a fuentes, ríos y aguas cristalinas.
+Cantidad de lugares: 3
+
+Ser: Nuberu
+Descripción: Ser relacionado con las nubes, las tormentas y el tiempo atmosférico.
+Cantidad de lugares: 3
+
+Ser: Busgosu
+Descripción: Criatura relacionada con los bosques y protectora de la naturaleza.
+Cantidad de lugares: 3
+
+Ser: Cuélebre
+Descripción: Ser con forma de gran serpiente o dragón que suele custodiar tesoros.
+Cantidad de lugares: 3
+
+Ser: Trasgu
+Descripción: Pequeño duende doméstico conocido por sus travesuras y su carácter inquieto.
+Cantidad de lugares: 3
+
+Ser: Guaxa
+Descripción: Figura relacionada con relatos tradicionales sobre una anciana misteriosa y peligrosa.
+Cantidad de lugares: 3
+
+Ser: Mouro
+Descripción: Seres legendarios que, según la tradición, habitaban Asturias desde tiempos remotos y vivían bajo tierra custodiando tesoros.
+Cantidad de lugares: 5
+
+========== EJERCICIO 7: CARACTERÍSTICAS DEL CUÉLEBRE ==========
+Dragón, Tesoro, Escamas
+
+========== EJERCICIO 8: SERES QUE HABITAN EN BOSQUES ==========
+Busgosu
+Cuélebre
+
+========== EJERCICIO 9: SERES QUE HABITAN EN CUEVAS Y ELEMENTOS DE SU LEYENDA ==========
+
+Ser: Xana
+Elementos de la leyenda:
+Fuente
+Tesoro
+Agua
+
+Ser: Busgosu
+Elementos de la leyenda:
+Bosque
+Animales
+Naturaleza
+
+Ser: Cuélebre
+Elementos de la leyenda:
+Tesoro
+Cueva
+Dragón
+
+Ser: Mouro
+Elementos de la leyenda:
+Tesoro
+Oro
+Minas
+Dólmenes
+Castros
+
+========== EJERCICIO 10: ¿Cuál es el ser con mayor nivel de peligrosidad? Muestra su nombre y nivel. ==========
+El nivel de peligrosidad máximo es de: 5. Los seres mitológicos con esta peligrosidad son los siguientes:
+Cuélebre
+Guaxa
+
+========== EJERCICIO 11: ¿Cuál es el ser con menor nivel de peligrosidad? Muestra su nombre y nivel. ==========
+El nivel de peligrosidad minimo es de: 1. Los seres mitológicos con esta peligrosidad son los siguientes:
+Trasgu
+
+========== EJERCICIO 12: Peligrosidad media de todos los seres. ==========
+3.2857142857142856
+
+========== EJERCICIO 13: SERES CON PELIGROSIDAD >= 4 ==========
+Cantidad: 3
+
+========== EJERCICIO 14: Comprueba si existe algún ser que tenga 'Tesoro' entre sus características. ==========
+Tiene tesoro este ser: Xana
+Tiene tesoro este ser: Cuélebre
+Tiene tesoro este ser: Mouro
+
+========== EJERCICIO 15: Comprueba si existe algún ser cuya leyenda tenga como elemento 'Rayos' ==========
+Tiene Rayos este ser: Nuberu
+
+========== EJERCICIO 16: Mostrar cada ser con un formato especifico ==========
+
+Nombre: Xana
+Leyenda: Las xanas de las fuentes
+Época: Noche de San Xuan
+
+Nombre: Nuberu
+Leyenda: El señor de las tormentas
+Época: Durante las tormentas
+
+Nombre: Busgosu
+Leyenda: El guardián del bosque
+Época: Todo el año
+
+Nombre: Cuélebre
+Leyenda: El guardián del tesoro
+Época: Noche de San Xuan
+
+Nombre: Trasgu
+Leyenda: El duende de la casa
+Época: Durante la noche
+
+Nombre: Guaxa
+Leyenda: La anciana misteriosa
+Época: Durante la noche
+
+Nombre: Mouro
+Leyenda: Los Mouros y los tesoros ocultos
+Época: Desde tiempos remotos
+
+========== EJERCICIO 17: Indica qué seres tienen una leyenda relacionada con la Noche de San Xuan ==========
+
+En la epoca Noche de San Xuan estos eres son los que estan:
+Xana
+Cuélebre
+
+========== EJERCICIO 18: Muestra todos los elementos de las leyendas que aparecen en el JSON, evitando repetir un elemento si aparece varias veces. ==========
+Todos los elementos de leyendas sin repetir son:
+Fuente
+Tesoro
+Agua
+Nubes
+Rayos
+Lluvia
+Bosque
+Animales
+Naturaleza
+Cueva
+Dragón
+Casa
+Travesuras
+Hogar
+Anciana
+Noche
+Misterio
+Oro
+Minas
+Dólmenes
+Castros
+
+========== FIN DE LOS EJERCICIOS ==========

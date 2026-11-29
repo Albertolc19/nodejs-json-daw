@@ -1,0 +1,28 @@
+{
+    "nombreCine": "Cine Felgueroso",
+    "ciudad": "Sama de Llangréu",
+    "abierto": true,
+    "peliculas": [
+        {
+            "titulo": "Volver a empezar",
+            "director": "José Luis Garci",
+            "duracion": 97,
+            "genero": "Drama",
+            "enCartelera": false
+        },
+        {
+            "titulo": "La torre de Suso",
+            "director": "Tom Fernández",
+            "duracion": 108,
+            "genero": "Comedia",
+            "enCartelera": true
+        },
+        {
+            "titulo": "Pídele cuentas al rey",
+            "director": "José Antonio Quirós",
+            "duracion": 110,
+            "genero": "Comedia",
+            "enCartelera": false
+        }
+    ]
+}
